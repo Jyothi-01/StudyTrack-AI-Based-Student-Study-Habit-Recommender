@@ -1,0 +1,127 @@
+/** @import must precede all other statements */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /**
+   * Tailwind CSS theme - Education-oriented color palette
+   * tailwind.config.ts expects the following color variables to be expressed as HSL values.
+   * A different format will require also updating the theme in tailwind.config.ts.
+  */
+  :root {
+    --background: 250 30% 98%;
+    --foreground: 220 15% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 15% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 15% 20%;
+
+    --primary: 225 90% 56%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 225 100% 85%;
+    --primary-dark: 225 75% 35%;
+
+    --secondary: 270 80% 58%;
+    --secondary-foreground: 0 0% 100%;
+    --secondary-light: 270 100% 85%;
+
+    --muted: 220 13% 92%;
+    --muted-foreground: 215 12% 46%;
+
+    --accent: 300 80% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 95%;
+    --ring: 225 90% 56%;
+
+    --radius: 0.75rem;
+
+    --success: 120 70% 45%;
+    --warning: 38 92% 50%;
+    --info: 225 90% 56%;
+
+    --sidebar-background: 250 30% 97%;
+
+    --sidebar-foreground: 220 15% 25%;
+
+    --sidebar-primary: 225 90% 56%;
+
+    --sidebar-primary-foreground: 0 0% 100%;
+
+    --sidebar-accent: 270 80% 58%;
+
+    --sidebar-accent-foreground: 0 0% 100%;
+
+    --sidebar-border: 220 13% 90%;
+
+    --sidebar-ring: 225 90% 56%;
+  }
+
+  .dark {
+    --background: 220 20% 10%;
+    --foreground: 250 30% 95%;
+
+    --card: 220 20% 15%;
+    --card-foreground: 250 30% 95%;
+
+    --popover: 220 20% 15%;
+    --popover-foreground: 250 30% 95%;
+
+    --primary: 225 90% 65%;
+    --primary-foreground: 220 20% 10%;
+
+    --secondary: 270 80% 68%;
+    --secondary-foreground: 220 20% 10%;
+
+    --muted: 220 13% 35%;
+    --muted-foreground: 215 12% 70%;
+
+    --accent: 300 80% 65%;
+    --accent-foreground: 220 20% 10%;
+
+    --destructive: 0 80% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 20% 25%;
+    --input: 220 20% 20%;
+    --ring: 225 90% 65%;
+    --sidebar-background: 220 20% 12%;
+    --sidebar-foreground: 250 30% 90%;
+    --sidebar-primary: 225 90% 65%;
+    --sidebar-primary-foreground: 220 20% 10%;
+    --sidebar-accent: 270 80% 68%;
+    --sidebar-accent-foreground: 220 20% 10%;
+    --sidebar-border: 220 20% 25%;
+    --sidebar-ring: 225 90% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+
+  :where(p, span, li, h1, h2, h3, h4, h5, h6, a, button, label, td, th) {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  pre,
+  code {
+    overflow-x: auto;
+    white-space: pre;
+  }
+}
